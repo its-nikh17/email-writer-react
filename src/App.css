@@ -1,0 +1,93 @@
+.app-card {
+  position: relative;
+  overflow: hidden;
+  animation: fadeUp 0.7s ease;
+}
+
+.app-card::before {
+  content: "";
+  position: absolute;
+  width: 260px;
+  height: 260px;
+  background: radial-gradient(circle, rgba(124, 92, 252, 0.22), transparent 70%);
+  top: -120px;
+  right: -120px;
+  pointer-events: none;
+}
+
+.app-card::after {
+  content: "";
+  position: absolute;
+  width: 220px;
+  height: 220px;
+  background: radial-gradient(circle, rgba(56, 189, 248, 0.18), transparent 70%);
+  bottom: -120px;
+  left: -120px;
+  pointer-events: none;
+}
+
+.hero-title {
+  background: linear-gradient(90deg, #ffffff, #b7c4ff, #7c5cfc);
+  background-size: 200% auto;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  animation: gradientMove 6s linear infinite;
+}
+
+.hero-subtitle {
+  color: #94a3b8;
+  margin-top: 10px;
+  margin-bottom: 28px;
+}
+
+.reply-box {
+  margin-top: 30px;
+  padding: 20px;
+  border-radius: 18px;
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  transition: 0.3s ease;
+}
+
+.reply-box:hover {
+  border-color: rgba(124, 92, 252, 0.4);
+  transform: translateY(-2px);
+}
+
+.generate-btn {
+  background: linear-gradient(90deg, #7c5cfc, #5b7fff) !important;
+}
+
+.generate-btn:hover {
+  background: linear-gradient(90deg, #6d4df8, #4d73ff) !important;
+}
+
+.copy-btn {
+  margin-top: 18px !important;
+}
+
+.glow {
+  box-shadow: 0 0 40px rgba(124, 92, 252, 0.2);
+}
+
+@keyframes gradientMove {
+  from {
+    background-position: 0%;
+  }
+
+  to {
+    background-position: 200%;
+  }
+}
+
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(25px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
